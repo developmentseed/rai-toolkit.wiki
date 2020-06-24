@@ -1,6 +1,4 @@
-## 2. Installation
-
-**2.1. Using Docker (recommended)**
+**Using Docker (recommended)**
 We strongly recommend using Docker for running the toolkit to efficiently manage all the dependencies for different OS platforms. 
 
 
@@ -25,7 +23,7 @@ We strongly recommend using Docker for running the toolkit to efficiently manage
     rai-toolkit --help
 
 
-**2.2. Without using Docker** 
+**Without using Docker** 
 If you are not using Docker, there are a few things you will need to setup.
 
 
