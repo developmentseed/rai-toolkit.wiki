@@ -1,5 +1,5 @@
 1. Getting Started
-2. Installation
+2. [Installation](https://github.com/developmentseed/rai-toolkit/wiki/Installation)
 3. [Setting up datasets](https://github.com/developmentseed/rai-toolkit/wiki/Setting-up-datasets)
     1. Downloading and importing population dataset
     2. Configure OpenStreetMap data for a country
