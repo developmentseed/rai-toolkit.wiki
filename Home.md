@@ -1,1 +1,19 @@
-* rai-toolkit user manual
+1. Getting Started
+2. Installation
+3. Setting up datasets
+    1. Downloading and importing population dataset
+    2. Configure OpenStreetMap data for a country
+    3. Importing custom shapefiles
+4. Conflating two datasets
+5. Calculating RAI
+6. Visualizing results
+7. Reporting issues
+
+## 1. Getting Started
+
+The RAI Toolkit is a command line utility to calculate accessibility index at a country level using road network and population datasets. The tool allows users to do analysis using OpenStreetMap data, as well as introduces several utilities to manage custom road network shapefiles.
+
+RAI Toolkit is written in Rust programming language. It uses PostgreSQL for storing spatial data and performing analysis. The toolkit relies of Mapbox Vector Tiles for visualizing the results. 
+
+To get started, all you need is a computer with Docker installed and some basic command-line knowledge.
+
