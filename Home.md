@@ -1,13 +1,13 @@
 1. Getting Started
 2. Installation
-3. Setting up datasets
+3. [Setting up datasets](https://github.com/developmentseed/rai-toolkit/wiki/Setting-up-datasets)
     1. Downloading and importing population dataset
     2. Configure OpenStreetMap data for a country
     3. Importing custom shapefiles
-4. Conflating two datasets
-5. Calculating RAI
-6. Visualizing results
-7. Reporting issues
+4. [Conflating two datasets](https://github.com/developmentseed/rai-toolkit/wiki/Conflating-datasets)
+5. [Calculating RAI](https://github.com/developmentseed/rai-toolkit/wiki/Calculating-RAI)
+6. [Visualizing results](https://github.com/developmentseed/rai-toolkit/wiki/Visualizing-Results)
+7. [Reporting issues](https://github.com/developmentseed/rai-toolkit/wiki/Reporting-Issues)
 
 ## 1. Getting Started
 
