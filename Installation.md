@@ -41,3 +41,6 @@ If you are not using Docker, there are a few things you will need to setup.
 
 - Finally, to verify the installation succeeded, run
     cargo run -- --help
+
+
+[Next: Setting up datasets](https://github.com/developmentseed/rai-toolkit/wiki/Setting-up-datasets)
