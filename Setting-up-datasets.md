@@ -3,6 +3,7 @@ Next, we’ll walk through the steps needed to setup all the datasets required f
 For the rai-toolkit to work, at the minimum, you need two datasets — gridded population and road network. 
 
 **Note about file formats**
+
 rai-toolkit relies on data being made available in standard open source formats.
 * Population [data in ASCII grid format](https://en.wikipedia.org/wiki/Esri_grid)
 * Road network data in [Line Delimited GeoJSON format](https://geojson.org/geojson-ld/)
