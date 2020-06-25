@@ -17,3 +17,5 @@ RAI Toolkit is written in Rust programming language. It uses PostgreSQL for stor
 
 To get started, all you need is a computer with Docker installed and some basic command-line knowledge.
 
+
+[Next: Installation](https://github.com/developmentseed/rai-toolkit/wiki/Installation)
