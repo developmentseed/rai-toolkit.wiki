@@ -2,6 +2,13 @@ Next, we’ll walk through the steps needed to setup all the datasets required f
 
 For the rai-toolkit to work, at the minimum, you need two datasets — gridded population and road network. 
 
+**Note about file formats**
+rai-toolkit relies on data being made available in standard open source formats.
+* Population [data in ASCII grid format](https://en.wikipedia.org/wiki/Esri_grid)
+* Road network data in [Line Delimited GeoJSON format](https://geojson.org/geojson-ld/)
+* To convert shapefiles to GeoJSONLD, use ogr2ogr - `ogr2ogr -t_srs 'EPSG:4326' -f 'GeoJSON' country.geojsonld custom-road-data/input.shp`
+* To convert a GeoJSON to GeoJSONLD, use [geojson2ndjson](https://www.npmjs.com/package/geojson2ndjson)
+
 **3.1 Downloading and importing population dataset**
 First, let’s download and import a population dataset. We recommend using the “Gridded Population of the World” product from NASA SEDAC. Though, you could use any gridded population data like WorldPop, for example.
 
