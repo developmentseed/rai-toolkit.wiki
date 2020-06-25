@@ -1,4 +1,4 @@
-1. Getting Started
+1. [Getting Started](https://github.com/developmentseed/rai-toolkit/wiki/User-Manual)
 2. [Installation](https://github.com/developmentseed/rai-toolkit/wiki/Installation)
 3. [Setting up datasets](https://github.com/developmentseed/rai-toolkit/wiki/Setting-up-datasets)
     1. Downloading and importing population dataset
