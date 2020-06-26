@@ -8,19 +8,19 @@ We strongly recommend using Docker for running the toolkit to efficiently manage
 
 
 - Next build, the docker image. Run 
-    docker build -t rai .
+    `docker build -t rai .`
 
 
 - Start the docker container by running 
-    docker run -p 4001:4001 --name rai rai
+    `docker run -p 4001:4001 --name rai rai`
 
 
 - Now in a new terminal, run the following to work with the toolkit
-    docker exec -it rai bash
+    `docker exec -it rai bash`
 
 
 - Finally run the following to verify that your installation is successful
-    rai-toolkit --help
+    `rai-toolkit --help`
 
 
 **Without using Docker** 
