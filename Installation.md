@@ -32,15 +32,15 @@ If you are not using Docker, there are a few things you will need to setup.
 
 
 - Create the `rai` database
-      echo "CREATE DATABASE rai;" | psql -U postgres
+      `echo "CREATE DATABASE rai;" | psql -U postgres`
 
 
 - Install dependencies by running:
-    cargo install
+    `cargo install`
 
 
 - Finally, to verify the installation succeeded, run
-    cargo run -- --help
+    `cargo run -- --help`
 
 
 [Next: Setting up datasets](https://github.com/developmentseed/rai-toolkit/wiki/Setting-up-datasets)
