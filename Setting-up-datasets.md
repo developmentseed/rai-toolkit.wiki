@@ -5,13 +5,13 @@ For the rai-toolkit to work, at the minimum, you need two datasets — gridded p
 **Note about file formats**
 
 rai-toolkit relies on data being made available in standard open source formats.
-* Population [data in ASCII grid format](https://en.wikipedia.org/wiki/Esri_grid)
+* Population [data in ASCII grid format](https://en.wikipedia.org/wiki/Esri_grid). Any GIS tool can convert .tif to .asc format.
 * Road network data in [Line Delimited GeoJSON format](https://geojson.org/geojson-ld/)
 * To convert shapefiles to GeoJSONLD, use ogr2ogr - `ogr2ogr -t_srs 'EPSG:4326' -f 'GeoJSON' country.geojsonld custom-road-data/input.shp`
 * To convert a GeoJSON to GeoJSONLD, use [geojson2ndjson](https://www.npmjs.com/package/geojson2ndjson)
 
 **3.1 Downloading and importing population dataset**
-First, let’s download and import a population dataset. We recommend using the “Gridded Population of the World” product from NASA SEDAC. Though, you could use any gridded population data like WorldPop, for example.
+First, let’s download and import a population dataset. We recommend using the “Gridded Population of the World” product from NASA SEDAC. Though, you could use any gridded population data like WorldPop, for example. The only requirement is to make sure the data is available in .asc format. 
 
 **Downloading NASA SEDAC Population data**
 
@@ -42,7 +42,7 @@ Now that we have downloaded population data and copied it into the docker contai
 This operation will take a few minutes since it’s importing global population grid into our database. You will only have to run this once.
 
 **3.2 Configure OpenStreetMap data for a country**
-Next, we need the road network data for the country we would like to calculate RAI for. As the most basic but reasonably accurate dataset, rai-toolkit works with OpenStreetMap data. You can also import a custom road network data to conflate.
+Next, we need the road network data for the country we would like to calculate RAI for. As the most basic but reasonably accurate dataset, rai-toolkit works with OpenStreetMap data. You can also import a custom road network data to conflate. Importing OpenStreetMap data is not mandatory and you can skip the `./utils/cache-osm.conf` step.
 
 **Add the country to rai-toolkit config file**
 First, we need to add the country and the link to OSM data to the rai-toolkit config file. Across the toolkit, we use the [ISO 3166-1 Alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).
