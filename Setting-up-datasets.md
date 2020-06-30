@@ -13,6 +13,18 @@ rai-toolkit relies on data being made available in standard open source formats.
 **3.1 Downloading and importing population dataset**
 First, let’s download and import a population dataset. We recommend using the “Gridded Population of the World” product from NASA SEDAC. Though, you could use any gridded population data like WorldPop, for example. The only requirement is to make sure the data is available in .asc format. 
 
+**Downloading WorldPop Population Data**
+
+- Find and download the resolution you are interested in (1k or less) from the [WorldPop](https://www.worldpop.org/project/categories?id=3) website.
+- Once you have selected the resolution, choose the country of interest and the year (generally the latest year)
+- On the final page click the green "Download Entire Dataset" button
+- Once downloaded, the .tif file can be converted to .asc and loaded via the SEDAC import script below. Or alternatively
+can be manually imported into the database following the population schema defined in the nasa import script.
+
+```
+gdal_translate -of GTiff <input>.tif <output>.asc
+```
+
 **Downloading NASA SEDAC Population data**
 
 - Visit the [NASA SEDAC page here](https://sedac.ciesin.columbia.edu/data/set/gpw-v4-population-count-rev11/data-download).
